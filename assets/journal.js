@@ -919,7 +919,8 @@ function aboutSections(){
  <p>${t('这里收藏我的游戏广告、交互试玩和创意工具，也记录我在制作过程中遇到的问题和生活里的小事。','This is where I share game ads, playable demos, creative tools and notes from everyday life.')}</p>
  <p>${t('网站用 HTML、CSS 和 JavaScript 搭建，文章和作品通过本地编辑器整理，静态页面托管在 GitHub Pages。','I build these pages with HTML, CSS and JavaScript, edit posts and projects locally, and host the site on GitHub Pages.')}</p>
  <p>${t('页面布局参考了','The layout takes inspiration from')} <a href="https://rainzt.cn/" target="_blank" rel="noopener">朝朝听雨 ↗</a> ${t('和','and')} <a href="https://github.com/Jarvis0227/Aemeath" target="_blank" rel="noopener">Aemeath ↗</a>${t('。','.')}</p>
- <div class="readLinks"><a href="#work">${t('浏览作品','Work')} →</a><a href="#guestbook">${t('前往留言板','Guestbook')} →</a></div></div></section>`
+ <div class="readLinks"><a href="#work">${t('浏览作品','Work')} →</a><a href="#guestbook">${t('前往留言板','Guestbook')} →</a>
+ <a class="timeMachine" href="${location.hostname==='zhouyouzhiai.github.io'?'classic/':'https://zhouyouzhiai.github.io/zhouyou-classic/'}">${markIcon('clock')}${t('时光机 · 回到旧版','Time machine · Classic site')}</a></div></div></section>`
 }
 function setSection(id){
  if(id.startsWith('changelog/'))id='changelog';

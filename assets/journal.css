@@ -286,7 +286,10 @@ body.insideSection main{min-height:calc(100svh - 112px)}
 .siteStory h3{font:44px Brush;margin-bottom:18px}
 .siteStory p{margin-bottom:14px;max-width:700px}
 .siteStory a{color:var(--mark)}
-.siteStory .readLinks{gap:24px}
+.siteStory .readLinks{gap:12px 24px}
+.siteStory .timeMachine{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 14px;border-radius:14px;border:1px solid color-mix(in srgb,var(--mark) 42%,transparent);background:color-mix(in srgb,var(--mark) 9%,transparent)}
+.siteStory .timeMachine .i{color:var(--mark)}
+.siteStory .timeMachine:is(:hover,:focus-visible){border-color:var(--mark);background:color-mix(in srgb,var(--mark) 17%,transparent)}
 @media(min-width:761px) and (max-width:1000px){
  header{width:96%;padding:0 10px}
  .navGroup>a{padding-right:0}
