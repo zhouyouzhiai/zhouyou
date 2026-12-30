@@ -1,0 +1,8 @@
+<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><style>*{box-sizing:border-box}body{margin:0;height:100svh;display:grid;place-items:center;color:white;background:radial-gradient(#513576,#110e2b);font:18px system-ui;overflow:hidden}#hud{position:absolute;top:16px;letter-spacing:2px}button{cursor:pointer;background:#ffe19d;padding:13px 24px;border:none;font:bold 17px system-ui;border-radius:40px;color:#351d44;touch-action:manipulation}#star{background:none;color:#ffe173;position:absolute;font:56px/1 Georgia;padding:10px;filter:drop-shadow(0 0 14px #ffbb35);transform:translate(-50%,-50%)}</style><div id="hud"></div><button id="go"></button><button id="star" hidden>★</button><script>
+let en=location.search.includes('en'),n,t,id;
+go.textContent=en?'Start · Catch 8 stars':'开始挑战 · 点亮 8 颗星';
+function next(){star.style.left=(14+Math.random()*72)+'%';star.style.top=(26+Math.random()*58)+'%'}
+function tick(){let time=Math.max(0,Math.ceil((t-Date.now())/1000));hud.textContent=n+' / 8　 ·　'+time+'s';if(!time||n===8){clearInterval(id);star.hidden=true;go.hidden=false;go.textContent=(n===8?(en?'You win!':'挑战成功'):(en?'Time’s up':'时间到'))+(en?' · Replay':' · 再玩一次')}}
+go.onclick=()=>{go.hidden=true;star.hidden=false;n=0;t=Date.now()+12000;next();tick();id=setInterval(tick,100)}
+star.onclick=()=>{if(Date.now()<t)n++;next();tick()}
+</script>
