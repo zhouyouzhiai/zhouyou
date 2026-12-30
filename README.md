@@ -1,3 +1,22 @@
+# ZhouYou 个人网站
+
+**个人主页 · 博客与相册 · GitHub Pages**
+
+[浏览网站](https://zhouyouzhiai.github.io/zhouyou/) ・ [查看电商前端项目](https://github.com/zhouyouzhiai/My-project)
+
+## 页面导航
+
+| 想了解的内容 | 源文件 |
+| --- | --- |
+| 个人主页与站点入口 | [首页](./index.html) |
+| 文章与生活记录 | [博客](./wangzhan/blog.html) · [相册](./wangzhan/photo.html) |
+| 访客交流 | [留言板](./wangzhan/lyb.html) |
+
+页面使用 HTML、CSS 和 JavaScript 构建，主页设计灵感来自 zyyo。下方保留早期开发笔记，其中的旧目录名以本页导航为准。
+
+<details>
+<summary>展开原始项目文档</summary>
+
 你好，我是周游！欢迎来到我的 GitHub 主页！我是一名前端开发者，专注于应用构建、响应式的 Web。我对前端技术充满热情，同时也对前端开发和服务器管理有一定的了解。我在这里分享我的项目、学习笔记和一些有趣的想法。
 这个界面是根据zyyo大佬借鉴他的网站有的灵感。后续还会再更新维护。
 
@@ -342,3 +361,6 @@ one/                              # 项目根目录
 ## 许可证
 
 本项目采用 MIT 许可证。详情请参阅 LICENSE 文件。
+
+
+</details>
